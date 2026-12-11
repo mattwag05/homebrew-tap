@@ -15,9 +15,9 @@ class Pippin < Formula
   # tasks), use `~/.local/bin/pippin` (stable copied path via `make install`).
   # pippin v0.31.0+ also re-execs disclaimed so the grant keys on its own identity
   # regardless of launcher (pippin-0vr).
-  url "https://github.com/mattwag05/pippin/releases/download/v2.1.1/pippin-2.1.1-arm64-macos.tar.gz"
-  version "2.1.1"
-  sha256 "79680a47c2b963b84ee3d23e203b0267522950d36821f232adeda99212c23a6f"
+  url "https://github.com/mattwag05/pippin/releases/download/v2.2.0/pippin-2.2.0-arm64-macos.tar.gz"
+  version "2.2.0"
+  sha256 "64d6ac2c1b6855606dedab070b4f4bcc2df7062037afd1d61578cd05003e5486"
   license "Apache-2.0"
 
   # `--HEAD` builds from source (for development). That path is ad-hoc/best-effort
